@@ -14,7 +14,7 @@ it's built on the ember metaphor: a small flame that never fully goes out, even 
 
 - **activity logging** — add what you did for self-care in seconds
 - **categories** — organize by movement, self care, home, social, or other
-- **streak counter** — see how many times you've chosen yourself
+- **counter** — a quiet tally of how often you've spent time for yourself. it's not a streak to protect or a goal to hit, just a way to see how much time you give yourself
 - **calendar view** — visual reminder of which days you showed up
 - **category filtering** — focus on one type of activity at a time
 - **daily affirmations** — unique, honest reminders each day (powered by Claude API)
@@ -38,7 +38,7 @@ ember/
 ├── pages/
 │   ├── api/
 │   │   ├── entries/          # CRUD operations for activities
-│   │   ├── counter.js        # Streak counter endpoint
+│   │   ├── counter.js        # Counter endpoint (total entries)
 │   │   ├── affirmation.js    # Daily affirmations
 │   │   └── auth/             # NextAuth routes
 │   ├── index.js              # Main homepage
@@ -51,7 +51,7 @@ ember/
 │   ├── BottomSheet/          # Edit/delete options
 │   ├── Form/                 # Add/edit activity form
 │   ├── Button/               # Reusable button component
-│   ├── EntryCounter/         # Streak display
+│   ├── EntryCounter/         # "times you chose yourself" counter
 │   ├── AffirmationDisplay/   # Daily affirmation text
 │   ├── SplashScreen/         # Affirmation splash on load
 │   └── ViewToggle/           # List/calendar toggle
@@ -185,7 +185,7 @@ found a bug? have a feature idea? feel free to open an issue or submit a pull re
 
 ember is built on a few core ideas:
 
-1. **no judgment** — missing a day doesn't break your streak or make you feel bad
+1. **no judgment** — missing a day doesn't reset anything or make you feel bad. the counter is there to show you how often you spend time for yourself, never to pressure you
 2. **small wins count** — logging a shower is as valid as running a marathon
 3. **honest, not toxic** — affirmations feel real, not motivational-poster generic
 4. **friction-free** — logging takes seconds, not minutes
