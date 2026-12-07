@@ -111,6 +111,15 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
+### test credentials
+
+to try the app without setting up GitHub OAuth, sign in with the built-in test account:
+
+- **username:** `fisch`
+- **password:** `fisch`
+
+this account is for local development and demos only.
+
 ## database schema
 
 **Entry Model**
