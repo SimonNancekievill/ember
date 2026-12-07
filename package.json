@@ -15,7 +15,7 @@
     "eslint-config-next": "13.4.8",
     "mongodb": "^7.10.0",
     "mongoose": "^9.13.2",
-    "motion": "^12.40.0",
+    "motion": "^15.0.1",
     "next": "13.4.8",
     "next-auth": "^4.24.15",
     "react": "18.2.0",
